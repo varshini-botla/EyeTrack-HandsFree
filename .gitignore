@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.log
+.gemini/
+*.task
+.vscode/
+node_modules/
+dist/
+build/
+*.pyc
+*.pyo
